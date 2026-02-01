@@ -1,0 +1,26 @@
+# LangChain core packages
+langchain
+langchain-community
+langchain-ollama
+langgraph
+
+# Vector store
+chromadb
+
+# Document loaders and text processing
+pypdf
+python-docx
+
+# Text splitting
+tiktoken
+
+# Utilities
+python-dotenv
+
+# API server
+fastapi
+uvicorn
+python-multipart
+
+# UI
+streamlit
